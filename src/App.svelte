@@ -12,6 +12,7 @@
   import InvoiceSettings from './InvoiceSettings.svelte';
   import Overview from './Overview.svelte';
   import StockAdjust from './StockAdjust.svelte';
+  import ThemeSettings from './ThemeSettings.svelte';
   import { formatCount, languageOptions, locale, setLocale, translator } from './locale';
   import type { Language } from './locale';
   import './app-copy';
@@ -374,6 +375,7 @@
               {/if}
               <div class="actions"><button class="primary" disabled={busy}>{t(busy ? 'Saving…' : 'Save business settings')}</button></div>
             </form>
+            <ThemeSettings/>
             <section class="panel entry-form">
               <h2>{t('Interface language')}</h2>
               <label><span class="sr-only">{t('Interface language')}</span>

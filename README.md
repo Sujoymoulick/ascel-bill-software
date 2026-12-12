@@ -17,6 +17,8 @@ Set up a business, add customers and stock items, and issue, print, or reopen in
 
 Choose an A4 template or a compact A5 or A6 laser layout. Set print defaults in Settings and pick a different layout on any invoice. Add a customer from the invoice or import contacts from CSV with a duplicate check.
 
+Pick an app colour in Settings: 12 ready colours or any colour of your own. Buttons, selected pages and charts follow it; stock warnings and printed invoices do not. `src/theme.ts` holds the list, which matches the Ascel Bill mobile app.
+
 The overview shows live sales, customer activity, and stock levels from the local workspace. Receive stock or enter a physical count from the stock alert list. The app supports English, Hindi, and Bengali. New invoices start in INR. Businesses without a GST registration can opt in to USD for ordinary invoices, with separate totals and sales exports by currency.
 
 Ascel Bill is proprietary software intended for licensed use. All rights reserved.
